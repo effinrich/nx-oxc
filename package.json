@@ -28,7 +28,7 @@
     "jest-environment-jsdom": "~30.5.2",
     "jest-environment-node": "~30.5.1",
     "jest-util": "~30.5.1",
-    "nx": "23.3.0",
+    "nx": "24.1.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "prettier": "~3.10.1",
